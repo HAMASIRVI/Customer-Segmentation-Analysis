@@ -1,6 +1,6 @@
 # Customer segmentation and retail sales
 
-[Explore the dashboard](https://rfm-analysis-dashboard-live.netlify.app/) · [View the analysis](build_dashboard.py)
+[Explore the dashboard](https://ganesh-sirvi-portfolio.netlify.app/retail/) · [View the analysis](build_dashboard.py)
 
 I used the Online Retail workbook to investigate two questions. Which customers account for the most sales? Which buyers would be worth contacting again?
 
